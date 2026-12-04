@@ -1,131 +1,76 @@
-<!-- ===================== Banner ===================== -->
-
-<p align="center">
- https://chatgpt.com/s/m_6a4fdcd080908191995f890602c7ba6b
-</p>
-
 ---
 
 # 🌐 Connect with Me
 
-<p align="center">
-
-<a href="https://yourportfolio.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/your-linkedin/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://leetcode.com/u/your-leetcode/" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white">
-</a>
-
-<a href="https://instagram.com/your-instagram/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-
-<a href="mailto:mahasinprodhan2@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</p>
+\<p align="center">   \<a href="[https://yourportfolio.com](https://yourportfolio.com)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio">   \</a>   \<a href="[https://www.linkedin.com/in/your-linkedin/](https://www.linkedin.com/in/your-linkedin/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   \</a>   \<a href="[https://leetcode.com/u/your-leetcode/](https://leetcode.com/u/your-leetcode/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" alt="LeetCode">   \</a>   \<a href="[https://instagram.com/your-instagram/](https://instagram.com/your-instagram/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram">   \</a>   \<a href="mailto\:mahasinprodhan2\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">   \</a> \</p>
 
 ---
 
 # 🚀 Key Projects
 
-<table>
-<tr>
+\<table>
+\<tr>
+\<td align="center" width="33%">
 
-<td align="center" width="33%">
+\<img src="./assets/docnow\.png" alt="DocNow" width="250">
 
-<img src="assets/docnow.png" alt="DocNow" width="100%">
+\<h3>🩺 DocNow\</h3>
 
-<h3>🩺 DocNow</h3>
+\<strong>Doctor Appointment Platform\</strong>
 
-<b>Doctor Appointment Platform</b>
+\<p>Role-based doctor appointment booking platform with secure payments, authentication, and appointment scheduling.\</p>
 
-Role-based doctor appointment booking platform with secure payments, authentication, and appointment scheduling.
+\<strong>Tech Stack\</strong>
 
-<b>Tech</b>
+\<p> \<code>React\</code> \<code>Node.js\</code> \<code>Express\</code>\<br> \<code>MongoDB\</code> \<code>JWT\</code> \<code>Razorpay\</code> \</p>
 
-`React` `Node.js` `Express` `MongoDB` `JWT` `Razorpay`
+\<a href="[https://github.com/mahasinprodhan/docnow](https://github.com/mahasinprodhan/docnow)">💻 Source Code\</a>
+ | 
+\<a href="[https://doc-now-nu.vercel.app/](https://doc-now-nu.vercel.app/)">🌐 Live Demo\</a>
 
-<br><br>
+\</td>
 
-<a href="https://github.com/mahasinprodhan/docnow">
-💻 Source Code
-</a>
+\<td align="center" width="33%">
 
-&nbsp;&nbsp;|&nbsp;&nbsp;
+\<img src="./assets/mindmine.png" alt="Mindmine Institute" width="250">
 
-<a href="https://doc-now-nu.vercel.app/">
-🌐 Live Demo
-</a>
+\<h3>🎓 Mindmine Institute\</h3>
 
-</td>
+\<strong>Coaching Institute Website\</strong>
 
-<td align="center" width="33%">
+\<p>A modern MERN-based coaching institute platform featuring courses, institute information, and responsive design.\</p>
 
-<img src="assets/mindmine.png" alt="Mindmine Institute" width="100%">
+\<strong>Tech Stack\</strong>
 
-<h3>🎓 Mindmine Institute</h3>
+\<p> \<code>React\</code> \<code>Node.js\</code>\<br> \<code>Express\</code> \<code>MongoDB\</code> \</p>
 
-<b>Coaching Institute Website</b>
+\<a href="[https://github.com/passportpulse/mind-mine-institute-mahasin](https://github.com/passportpulse/mind-mine-institute-mahasin)">💻 Source Code\</a>
+ | 
+\<a href="[https://mind-mine-institute-mahasin.vercel.app/](https://mind-mine-institute-mahasin.vercel.app/)">🌐 Live Demo\</a>
 
-A modern MERN-based coaching institute platform featuring courses, institute information, and responsive design.
+\</td>
 
-<b>Tech</b>
+\<td align="center" width="33%">
 
-`React` `Node.js` `Express` `MongoDB`
+\<img src="./assets/civira.png" alt="CIVIRA" width="250">
 
-<br><br>
+\<h3>🌍 CIVIRA\</h3>
 
-<a href="https://github.com/passportpulse/mind-mine-institute-mahasin">
-💻 Source Code
-</a>
+\<strong>AI-Powered Civic Issue Reporting System\</strong>
 
-&nbsp;&nbsp;|&nbsp;&nbsp;
+\<p>Geo-tagged complaint reporting platform with officer workflow, AI-assisted categorization, and complaint tracking.\</p>
 
-<a href="https://mind-mine-institute-mahasin.vercel.app/">
-🌐 Live Demo
-</a>
+🟢 \<strong>Ongoing\</strong>
 
-</td>
+\<strong>Tech Stack\</strong>
 
-<td align="center" width="33%">
+\<p> \<code>React\</code> \<code>Node.js\</code>\<br> \<code>Express\</code> \<code>MongoDB\</code>\<br> \<code>Maps API\</code> \<code>AI\</code> \</p>
 
-<img src="assets/civira.png" alt="CIVIRA" width="100%">
+\<a href="[https://github.com/mahasinprodhan/civira](https://github.com/mahasinprodhan/civira)">💻 Source Code\</a>
+ | 
+\<a href="[https://civira.onrender.com/](https://civira.onrender.com/)">🌐 Live Demo\</a>
 
-<h3>🌍 CIVIRA</h3>
-
-<b>AI-Powered Civic Issue Reporting System</b>
-
-Geo-tagged complaint reporting platform with officer workflow, AI-assisted categorization, and complaint tracking.
-
-🟢 <b>Ongoing</b>
-
-<b>Tech</b>
-
-`React` `Node.js` `Express` `MongoDB` `Maps API` `AI`
-
-<br><br>
-
-<a href="https://github.com/mahasinprodhan/civira">
-💻 Source Code
-</a>
-
-&nbsp;&nbsp;|&nbsp;&nbsp;
-
-<a href="https://civira.onrender.com/">
-🌐 Live Demo
-</a>
-
-</td>
-
-</tr>
-</table>
+\</td> \</tr> \</table>
 
 ---
+
